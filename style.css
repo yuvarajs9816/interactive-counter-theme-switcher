@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #222222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* JavaScript will add/remove this class */
+.dark-mode {
+  background-color: #03031e;
+  color: #ffffff;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 16px;
+  margin: 5px;
+  cursor:pointer;
+  border-radius: 6px;
+}
